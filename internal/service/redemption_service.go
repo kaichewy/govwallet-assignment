@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/kaichew/govwallet-assignment/internal/apperrors"
-	"github.com/kaichew/govwallet-assignment/internal/models"
-	"github.com/kaichew/govwallet-assignment/internal/repository"
+	"github.com/kaichewy/govwallet-assignment/internal/apperrors"
+	"github.com/kaichewy/govwallet-assignment/internal/models"
+	"github.com/kaichewy/govwallet-assignment/internal/repository"
 )
 
 // RedemptionService defines the business logic for gift redemptions.

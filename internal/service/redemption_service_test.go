@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/kaichew/govwallet-assignment/internal/apperrors"
-	"github.com/kaichew/govwallet-assignment/internal/models"
-	"github.com/kaichew/govwallet-assignment/internal/service"
+	"github.com/kaichewy/govwallet-assignment/internal/apperrors"
+	"github.com/kaichewy/govwallet-assignment/internal/models"
+	"github.com/kaichewy/govwallet-assignment/internal/service"
 )
 
 // --- mock repositories ---

@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/kaichew/govwallet-assignment/internal/models"
-	"github.com/kaichew/govwallet-assignment/internal/repository"
+	"github.com/kaichewy/govwallet-assignment/internal/models"
+	"github.com/kaichewy/govwallet-assignment/internal/repository"
 )
 
 func newTempRedemptionRepo(t *testing.T) (repository.RedemptionRepository, string) {

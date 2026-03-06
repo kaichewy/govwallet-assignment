@@ -5,8 +5,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/kaichew/govwallet-assignment/internal/apperrors"
-	"github.com/kaichew/govwallet-assignment/internal/repository"
+	"github.com/kaichewy/govwallet-assignment/internal/apperrors"
+	"github.com/kaichewy/govwallet-assignment/internal/repository"
 )
 
 func writeTempCSV(t *testing.T, content string) string {

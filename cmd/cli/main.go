@@ -8,9 +8,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/kaichew/govwallet-assignment/internal/apperrors"
-	"github.com/kaichew/govwallet-assignment/internal/repository"
-	"github.com/kaichew/govwallet-assignment/internal/service"
+	"github.com/kaichewy/govwallet-assignment/internal/apperrors"
+	"github.com/kaichewy/govwallet-assignment/internal/repository"
+	"github.com/kaichewy/govwallet-assignment/internal/service"
 )
 
 const usage = `GovWallet Gift Redemption CLI

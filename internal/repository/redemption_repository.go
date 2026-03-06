@@ -6,7 +6,7 @@ import (
 	"os"
 	"sync"
 
-	"github.com/kaichew/govwallet-assignment/internal/models"
+	"github.com/kaichewy/govwallet-assignment/internal/models"
 )
 
 // RedemptionRepository defines the interface for accessing redemption data.

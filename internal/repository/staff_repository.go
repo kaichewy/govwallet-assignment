@@ -6,8 +6,8 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/kaichew/govwallet-assignment/internal/apperrors"
-	"github.com/kaichew/govwallet-assignment/internal/models"
+	"github.com/kaichewy/govwallet-assignment/internal/apperrors"
+	"github.com/kaichewy/govwallet-assignment/internal/models"
 )
 
 // StaffRepository defines the interface for accessing staff mapping data.
